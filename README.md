@@ -3,4 +3,4 @@
 <img width="1024" height="576" alt="2026-12-17 08-19-10スクリーンショット" src="https://github.com/user-attachments/assets/3e394671-56f3-47b9-849d-8605e04a3bb9" />
 
 Debian 13ベースのLinuxディストリビューションです。デスクトップ環境はMATEで、壁紙はPexelsからです。DockにはCairo-Dockを使用しております。
-独自アプリなどには、Python 3を使用しております。iso作成にはpenguins-eggsを使用しております。
+独自アプリなどにはPython 3を使用しております。iso作成にはpenguins-eggsを使用しております。
