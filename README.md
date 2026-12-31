@@ -1,4 +1,4 @@
-# Mec-OS-v1.06.5-Snow-Tiger
+# Mec-OS-v1.06.8-Snow-Tiger
 <img width="640" height="187" alt="welcome" src="https://github.com/user-attachments/assets/e391edca-15ab-4680-9567-44d4a4557a66" />
 <img width="1024" height="576" alt="2026-12-31 18-40-52-スクリーンショット" src="https://github.com/user-attachments/assets/81d3f054-e042-4580-b82f-2d9be2294481" />
 
